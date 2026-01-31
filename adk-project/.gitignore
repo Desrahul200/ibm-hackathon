@@ -1,0 +1,16 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Env
+.env
